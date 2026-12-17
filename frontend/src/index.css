@@ -1,0 +1,12 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-ink text-slate-200 font-sans; background-image: radial-gradient(900px 500px at 85% -10%, rgba(124,58,237,.22), transparent), radial-gradient(700px 400px at 0% 0%, rgba(34,211,238,.12), transparent); }
+.glass { @apply bg-panel/70 border border-edge rounded-xl backdrop-blur; box-shadow: 0 0 0 1px rgba(34,211,238,.05), 0 8px 30px rgba(0,0,0,.35); }
+.grid-bg { background-image: linear-gradient(rgba(34,211,238,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(34,211,238,.07) 1px, transparent 1px); background-size: 48px 48px; animation: drift 14s linear infinite; }
+@keyframes drift { to { background-position: 48px 48px; } }
+@keyframes bob { 50% { transform: translateY(-10px); } }
+.bob { animation: bob 5s ease-in-out infinite; }
+.btn { @apply px-4 py-2 rounded-lg text-sm font-bold transition; }
+.btn-primary { @apply bg-gradient-to-r from-cyan-400 to-violet-500 text-ink hover:brightness-110; }
+.btn-ghost { @apply border border-edge hover:border-cyan-400 text-slate-200; }
+.inp { @apply bg-ink border border-edge rounded-lg px-3 py-1.5 text-sm text-slate-200; }
+@media (prefers-reduced-motion: reduce) { .grid-bg, .bob { animation: none; } }
